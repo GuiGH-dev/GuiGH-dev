@@ -7,7 +7,9 @@
 ## 👨‍💻 Sobre mim
 
 Sou estudante de tecnologia interessado em programação, eletrônica e desenvolvimento de software.
+
 Estou aprendendo novas tecnologias e desenvolvendo projetos para aprimorar minhas habilidades.
+
 acredito que seja interessante integrar a eletrônica junto com a programção, oque une os assuntos no qual estudo
 
 ## 🧠 Tecnologias que estou aprendendo
